@@ -1,6 +1,5 @@
 import type { Project, FillerTile } from '../types'
 import { SAMSUNG_EQ_CASE_STUDY } from './projects/samsungeq'
-import { IZAK_CASE_STUDY } from './projects/izak'
 
 // Twelve shipped surfaces + the architecture "Studio" cottage, mapped onto the
 // complexity (x) / audience (y) graph.
@@ -33,8 +32,29 @@ export const PROJECTS: Project[] = [
     desc: 'A TV-first smart home on NextGenTV: the screen the household shares runs the home, the phone sets it up, and software updates reach every device at once over broadcast. Product designer on the core team: research, IA, TV and mobile UI, the storyboard connecting iZak into Mo, and a LiDAR scanning feature.',
     tags: ['Enterprise', 'Smart Home', 'Spatial', 'UX Research', 'Mobile'],
     ogImage: '/IMAGES/izak-og.png',
-    // Public rich case study — no password (see src/data/projects/izak.ts).
-    richCaseStudy: IZAK_CASE_STUDY,
+    // Password-gated like the featured trio: only the teaser ships publicly;
+    // the full study is encrypted at build (see src/data/lockedCaseStudies.ts).
+    locked: true,
+    teaser: {
+      summary:
+        'A smart home run from the screen the whole household shares. iZak puts home control on the TV, uses the phone for setup, and delivers software updates to every device at once over broadcast.',
+      metric: { value: '3', label: 'design rounds to final screens' },
+      role: 'Product Designer · core iZak team · research, IA, TV and mobile UI',
+      highlights: [
+        'Reframed the smart home around the whole household, not just the one person who installed the devices.',
+        'Designed a TV-first experience with a mobile companion for setup, built on one model: Devices, Spaces and Playbooks.',
+        'Turned broadcast software updates into something people can see and trust, instead of a chore they skip.',
+        'Storyboarded how iZak connects into Mo, and designed a LiDAR room-scanning feature.',
+      ],
+      covers: [
+        'Research, personas and the service blueprint',
+        'Information architecture',
+        'Key user flows on TV and mobile',
+        'Three design iterations',
+        'The interactive 3D home',
+        'Business model and success metrics',
+      ],
+    },
   },
   {
     id: 'paas',
